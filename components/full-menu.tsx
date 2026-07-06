@@ -160,28 +160,28 @@ const MENU_DATA: MenuCategory[] = [
         price: "7€",
         description:
           "Avant cuisson : escalope panée, mozzarella, oignons rouges. Après cuisson : salade, tomates cerises, sauce maison.",
-        image: "/images/products/volcano-escalope.jpg",
+        image: "/images/products/volcano-escalope.png",
       },
       {
         name: "El Volcano Poulet",
         price: "7€",
         description:
           "Avant cuisson : poulet grillé mariné, mozzarella, oignons rouges. Après cuisson : salade, tomates cerises, sauce maison.",
-        image: "/images/products/volcano-poulet.jpg",
+        image: "/images/products/volcano-poulet.png",
       },
       {
         name: "El Volcano Thon",
         price: "7€",
         description:
           "Avant cuisson : thon, mozzarella, oignons rouges, olives noires. Après cuisson : salade, tomates cerises, sauce maison.",
-        image: "/images/products/volcano-thon.jpg",
+        image: "/images/products/volcano-thon.png",
       },
       {
         name: "El Volcano Jambon",
         price: "7€",
         description:
           "Avant cuisson : jambon de dinde fumé, mozzarella, champignons frais. Après cuisson : salade, tomates cerises, sauce maison.",
-        image: "/images/products/volcano-jambon.jpg",
+        image: "/images/products/volcano-jambon.png",
       },
     ],
   },
@@ -545,7 +545,7 @@ function ElPanino() {
           className="relative h-72 w-full overflow-hidden rounded-lg border border-primary/15 sm:h-96"
         >
           <Image
-            src="/images/products/el-panino-hero.jpg"
+            src="/images/products/el-panino-hero.png"
             alt="El Panino"
             fill
             className="object-cover"

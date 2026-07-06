@@ -460,7 +460,7 @@ export function LandingPage() {
                 title: "El Panino",
                 desc: "Pains généreux remplis d'ingrédients frais et préparés selon vos envies.",
                 price: "À partir de 5,50€",
-                img: "/images/products/el-panino-hero.jpg",
+                img: "/images/products/el-panino-hero.png",
               },
             ].map((item, i) => (
               <motion.div
